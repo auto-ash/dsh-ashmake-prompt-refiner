@@ -1,0 +1,4 @@
+{
+  "title": "dsh-ashmake-prompt-refiner",
+  "description": "在每个用户提示词后追加澄清要求，让 Agent 先沟通、再写出优化后的提示词，并把原始对话归档供工具回查。"
+}

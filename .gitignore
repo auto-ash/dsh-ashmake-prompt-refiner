@@ -1,0 +1,18 @@
+# Installed dependencies
+node_modules/
+
+# Package tarballs (install directly from GitHub; not committed)
+*.tgz
+*.tar.gz
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.tmp.*
+.DS_Store
+Thumbs.db
+
+# Coverage and local test output
+coverage/
+.nyc_output/
+test-results/

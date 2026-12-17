@@ -1,0 +1,4 @@
+- insert:
+    - id: ashmake-prompt-refiner
+      name: dsh-ashmake-prompt-refiner
+      config: {}

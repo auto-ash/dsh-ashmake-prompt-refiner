@@ -1,0 +1,46 @@
+{
+  "name": "dsh-ashmake-prompt-refiner",
+  "version": "1.0.0",
+  "description": "Clarify requirements before work, write a precise prompt, hide the raw dialogue from the working context, and keep it retrievable through a tool.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/auto-ash/dsh-ashmake-prompt-refiner.git"
+  },
+  "homepage": "https://github.com/auto-ash/dsh-ashmake-prompt-refiner#readme",
+  "bugs": {
+    "url": "https://github.com/auto-ash/dsh-ashmake-prompt-refiner/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/*.js",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-tool",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

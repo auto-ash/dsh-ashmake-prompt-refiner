@@ -1,0 +1,4 @@
+{
+  "title": "dsh-ashmake-prompt-refiner",
+  "description": "Appends a clarification instruction to every user prompt, lets the agent clarify and write a refined prompt before working, and archives the raw dialogue for tool-based retrieval."
+}
